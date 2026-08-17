@@ -1,0 +1,191 @@
+{
+  "interactionModel": {
+      "languageModel": {
+          "invocationName": "never have i ever",
+          "intents": [
+              {
+                  "name": "AMAZON.CancelIntent",
+                  "samples": []
+              },
+              {
+                  "name": "AMAZON.HelpIntent",
+                  "samples": []
+              },
+              {
+                  "name": "AMAZON.StopIntent",
+                  "samples": []
+              },
+              {
+                  "name": "AMAZON.RepeatIntent"
+              },
+              {
+                  "name": "AMAZON.StartOverIntent"
+              },
+              {
+                  "name": "AMAZON.PauseIntent",
+                  "samples": [
+                      "wait",
+                      "hold on",
+                      "hold up",
+                      "pause for discussion",
+                      "pause for conversation",
+                      "discussion time",
+                      "conversation time",
+                      "discussion",
+                      "conversation"
+                  ]
+              },
+              {
+                  "name": "MenuSelectionIntent",
+                  "samples": ["{menu_option}"],
+                  "slots":[
+                      {
+                          "name": "menu_option",
+                          "type": "MENU_OPTIONS"
+                      }
+                  ]
+              },
+              {
+                  "name": "NameIntent",
+                  "samples": [
+                      " {Query}",
+                      "My name is {Query}"
+                  ],
+                  "slots": [
+                      {
+                          "name": "Query",
+                          "type": "AMAZON.SearchQuery"
+                      }
+                  ]
+              },
+              {
+                  "name": "NumberIntent",
+                  "samples": ["{number}"],
+                  "slots": [
+                      {
+                        "name": "number",
+                        "type": "AMAZON.NUMBER"
+                      }
+                  ]
+              },
+              {
+                  "name": "NewGameIntent",
+                  "samples": [
+                      "start a game",
+                      "start a new game",
+                      "start game",
+                      "play game",
+                      "new game",
+                      "start",
+                      "begin",
+                      "play",
+                      "restart game"
+                  ],
+                  "slots": []
+              },
+              {
+                  "name": "RepeatStatementIntent",
+                  "samples": [
+                      "repeat statement",
+                      "repeat prompt",
+                      "repeat last prompt",
+                      "repeat last statement"
+                  ]
+              },
+              {
+                  "name": "AnswerIntent",
+                  "slots": [
+                      {
+                          "name": "answer",
+                          "type": "LIST_OF_ANSWERS"
+                      }
+                  ],
+                  "samples": [
+                      "{answer}"
+                  ]
+              }
+          ],
+          "types": [
+              {
+                  "name": "LIST_OF_ANSWERS",
+                  "values": [
+                      {
+                          "name": {
+                              "value": "yes",
+                              "synonyms": [
+                                  "yeah",
+                                  "yep",
+                                  "i have",
+                                  "indeed",
+                                  "affirmative",
+                                  "i did",
+                                  "sure",
+                                  "ye"
+                              ]
+                          }
+                      },
+                      {
+                          "name": {
+                              "value": "no",
+                              "synonyms": [
+                                  "nope",
+                                  "nah",
+                                  "negative",
+                                  "I did not",
+                                  "I haven't",
+                                  "I have not",
+                                  "never",
+                                  "ney",
+                                  "nay",
+                                  "na",
+                                  "ne"
+                              ]
+                          }
+                      },
+                      {
+                          "name": {
+                              "value": "skip",
+                              "synonyms": [
+                                  "i'd prefer not to answer",
+                                  "i don't know",
+                                  "I do not know",
+                                  "skip my turn",
+                                  "skip turn"
+                              ]
+                          }
+                      }
+                  ]
+              },
+              {
+                  "name": "MENU_OPTIONS",
+                  "values": [
+                      {
+                          "name":{
+                              "value":"standard statements",
+                              "synonyms":[
+                                  "regular game",
+                                  "regular",
+                                  "default",
+                                  "standard",
+                                  "default game",
+                                  "standard package",
+                                  "standard edition"
+                              ]
+                          }
+                      },
+                      {
+                          "name":{
+                              "value": "thanksgiving",
+                              "synonyms":[
+                                  "thanksgiving game",
+                                  "thanksgiving edition",
+                                  "thanksgiving package"
+                              ]
+                          }
+                      }
+                  ]
+              }
+          ]
+      }
+  }
+}
